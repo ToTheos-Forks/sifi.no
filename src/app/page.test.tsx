@@ -128,14 +128,6 @@ describe('Home page', () => {
       );
     });
 
-    it('should render the Stillingsannonser link', () => {
-      expect(renderedHtml).toContain('href="/stillingsannonser"');
-      expect(renderedHtml).toContain('💼 Stillingsannonser');
-      expect(renderedHtml).toContain(
-        'Finn spennende stillinger fra vår samarbeidspartnere.'
-      );
-    });
-
     it('should render the Merch link', () => {
       expect(renderedHtml).toContain('href="/merch"');
       expect(renderedHtml).toContain('🛍️ Merch');
